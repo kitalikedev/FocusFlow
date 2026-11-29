@@ -4,7 +4,7 @@
 
 - **Live website:** https://focus-flow-two-wheat.vercel.app
 - **Source code:** https://github.com/kitalikedev/FocusFlow
-- **Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/1cmKTYNC1bvsAntp_UCvHEP3iSv4Z9ofo/view?usp=sharing)
+- **Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/17ly4wrnDReVQvTAzKgOh7dFE9gdTOp1g/view?usp=sharing)
 - **Course:** Web Design and Development (CSB25022), VNUK. Group 1, class 24SE1.
 - **For graders:** where to find each item of the rubric: [section 11](#11-rubric-map-where-to-find-each-item); what we changed after the trial grading of 22/11/2026: [section 12](#12-changes-since-the-trial-grading).
 
