@@ -97,36 +97,43 @@
 
 ### 1. Việc đã làm
 
+- Đảm nhận phần **đánh giá và kiểm thử giao diện nội bộ (UI/UX review)** cho sản phẩm **FocusFlow** trong giai đoạn tổng hợp hoàn thiện dự án của nhóm (cùng lúc các thành viên khác thực hiện tối ưu Lighthouse lần 2, sửa lỗi, hoàn thiện báo cáo `README` và quay video demo).
+- Trực tiếp rà soát, kiểm tra lại toàn bộ luồng trải nghiệm, độ đồng bộ màu sắc của bộ 12 theme và khả năng hiển thị responsive trên cả desktop lẫn mobile sau khi các tính năng của nhóm được gộp lại.
+- Ghi nhận các điểm chưa đồng nhất về bố cục, khoảng cách và phản hồi tương tác trên giao diện để báo cho các thành viên phụ trách điều chỉnh kịp thời trước khi chốt bản nộp.
 
 ### 2. Khó khăn và cách giải quyết
 
+- **Khó khăn:** Nhiều phần giao diện và tính năng mới được ghép lại cùng lúc nên dễ phát sinh lỗi lệch bố cục hoặc hiển thị chưa đồng đều giữa các theme và kích thước màn hình.
+- **Cách giải quyết:** Đứng ở góc độ người dùng cuối để kiểm thử lần lượt từng trang (Home, Themes, Analytics, Tracking, About và `/app`) trên nhiều kích thước màn hình, liệt kê rõ các lỗi hiển thị cần chỉnh sửa để nhóm khắc phục gọn trước deadline.
 
 ### 3. Tự đánh giá đóng góp
 
-- Mức độ đóng góp (1 – 5):
-- Nhận xét: 
-
+- Mức độ đóng góp (1 – 5): 4
+- Nhận xét: Hoàn thành nhiệm vụ rà soát, đánh giá giao diện nội bộ đúng tiến độ, giúp đảm bảo tính đồng bộ và thẩm mỹ cho sản phẩm trước khi nhóm nộp bài.
 ---
 
-## Sprint 6: Sửa theo bản chấm thử (26/11 – 27/11/2026)
+## Sprint 6: Sửa theo bản chấm thử (26/11 – 29/11/2026)
 
 ### 1. Việc đã làm
 
 | Việc | Pull request / nơi lưu |
 | :--- | :--- |
-| Đánh giá UI/UX nhóm PawPass và đăng thành issue trên repo của nhóm đó ([#65](https://github.com/kitalikedev/FocusFlow/issues/65)) | [PawPass #23](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) |
+| Đánh giá chéo UI/UX nhóm PawPass lần 1 & lần 2, theo dõi đối soát và cập nhật báo cáo vào `docs/PEER_REVIEW.md` ([#65](https://github.com/kitalikedev/FocusFlow/issues/65), [#100](https://github.com/kitalikedev/FocusFlow/issues/100)) | [PawPass #23](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23), [PawPass PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27), `docs/PEER_REVIEW.md` |
 | Dự họp rà soát lược đồ cơ sở dữ liệu tối 26/11 trên Discord (đủ 5 người) | Buổi 7 trong `docs/MEETING_NOTES.md` |
 
-- Trực tiếp trải nghiệm và kiểm thử giao diện website **PawPass** trên cả máy tính (Edge) và màn hình điện thoại `375px` (DevTools) theo 3 tiêu chí: dễ dùng, thẩm mỹ và thân thiện với người dùng (bao gồm kiểm tra bố cục responsive, thao tác form và điều hướng bằng phím `Tab`).
-- Tổng hợp kết quả đánh giá, cắt và khoanh vùng chi tiết các vị trí lỗi hiển thị dấu tiếng Việt của font chữ viết tay trên 5 màn hình (`#/login`, `#/dashboard`, `#/search`, `#/pets`, `#/account`), đồng thời đề xuất phương án cải thiện cho các bản cập nhật sau tại [PawPass #23](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) và theo dõi đối soát PR với nhóm bạn.
+- **Đánh giá chéo lần 1 (27/11/2026):** Kiểm thử giao diện **PawPass** trên máy tính và điện thoại (`375px`), tổng hợp và báo cáo lỗi font chữ viết tay chưa hỗ trợ đủ dấu tiếng Việt trên 5 màn hình (`#/login`, `#/dashboard`, `#/search`, `#/pets`, `#/account`) kèm đề xuất thay thế bộ font hỗ trợ subset `vietnamese` tại [PawPass #23](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23).
+- **Đánh giá chéo lần 2 (27/11/2026):** Kiểm thử lại toàn bộ các trang (`/`, `#/pets`, `#/search`, `#/account` và cửa sổ Thêm thú cưng) trên Laptop (Chrome) và giả lập iPhone 16 (`393 × 852 px`) theo đủ 3 tiêu chí (**Thẩm mỹ**, **Dễ dùng**, **Thân thiện**); ghi nhận 4 điểm mạnh và bổ sung 2 đề xuất cải thiện kèm ảnh chụp minh họa:
+  1. Thêm tùy chọn ẩn/hiện mật khẩu tại màn hình Đăng nhập, Đăng ký và Đổi mật khẩu.
+  2. Viết hoa chữ cái đầu cho các tiêu đề phụ để đồng nhất văn bản toàn trang.
+- **Theo dõi phản hồi & hoàn thiện tài liệu:** Đối soát phản hồi ngày 27–28/11 của nhóm PawPass (nhóm bạn đã bổ sung checkbox *"Hiện mật khẩu"* qua [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27), giải trình lý do giữ thiết kế viết thường cho tiêu đề phụ và đóng Issue #23), sau đó cập nhật toàn bộ kết quả cùng ảnh minh họa vào `docs/PEER_REVIEW.md` để đóng Issue #100.
 - Tham gia họp nhóm buổi 7 trên Discord để rà soát và thống nhất lược đồ cơ sở dữ liệu cùng các thành viên.
 
 ### 2. Khó khăn và cách giải quyết
 
-- **Khó khăn:** Ở bản nháp đầu tiên của issue góp ý, nội dung mới chỉ kiểm thử trên máy tính và tập trung vào một màn hình nên chưa đủ chiều sâu theo nhận xét của bản chấm thử.
-- **Cách giải quyết:** Bổ sung kiểm thử trên giao diện điện thoại `375px`, kiểm tra thêm điều hướng bàn phím (`Tab`), tách riêng và khoanh đỏ vị trí lỗi trên từng ảnh chụp màn hình (che thông tin cá nhân) để cập nhật lại issue chi tiết và rõ ràng hơn.
+- **Khó khăn:** Ở lần đánh giá đầu tiên (27/11), nội dung góp ý mới chỉ xoay quanh một lỗi lặp lại (font chữ tiếng Việt) nên chưa bao quát đủ 3 tiêu chí theo yêu cầu bản chấm thử.
+- **Cách giải quyết:** Thực hiện kiểm thử bổ sung lần 2 trên toàn bộ các trang ở cả giao diện máy tính (Chrome) và giả lập iPhone 16 (`393 × 852 px`), chụp ảnh minh họa cho từng góp ý mới, theo dõi đến khi nhóm bạn phản hồi và merge PR sửa lỗi, đồng thời cập nhật đầy đủ vào `docs/PEER_REVIEW.md`.
 
 ### 3. Tự đánh giá đóng góp
 
 - Mức độ đóng góp (1 – 5): 5
-- Nhận xét: Hoàn thành đầy đủ việc kiểm thử UI/UX chéo trên cả PC và Mobile theo nhận xét bản chấm thử, đồng thời tham gia rà soát cơ sở dữ liệu đúng tiến độ cùng nhóm.
+- Nhận xét: Hoàn thành đầy đủ 2 vòng kiểm thử và đánh giá chéo UI/UX trên cả PC và Mobile theo nhận xét bản chấm thử, theo dõi đối soát đến khi nhóm bạn khắc phục và cập nhật trọn vẹn báo cáo vào repository của nhóm.
