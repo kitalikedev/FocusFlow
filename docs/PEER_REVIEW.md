@@ -21,7 +21,7 @@ Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Mỗi mục chấm 
 
 | Nhóm được đánh giá | Người viết | Bài đánh giá | Ngày | Phản hồi của nhóm |
 | :--- | :--- | :--- | :--- | :--- |
-| PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | **Đã trả lời** ([28/11]([<LINK_PHAN_HOI>)](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575): làm góp ý 1 trong [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27) (`Closes #23`), không làm góp ý 2 và có ghi lý do |
+| PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | **Đã trả lời** ([28/11](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575)): làm góp ý 1 trong [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27) (`Closes #23`), không làm góp ý 2 và có ghi lý do |
 | Let's Talk (nhóm 3) | Sanh | [Issue #71 trên repo Let's Talk](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71) | 27/11/2026 (thử web ngày 26/11) | Chưa có (đến thời điểm viết) |
 | Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Nhóm Đạt đã gửi bài đánh giá cho FocusFlow (phần B) |
 
@@ -97,10 +97,9 @@ Bài đăng ở [Issue #23 trên repo PawPass](https://github.com/iceruychi-neti
 
 | Ảnh #1 | Ảnh #2 |
 | :---: | :---: |
-| <img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/d058a0fc-0e00-43b3-8c82-619a330e3eb1" />
-| <img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/f07d2ea7-6b71-479b-bcba-11f409633a13" />
+| <img width="600" alt="Ô mật khẩu PawPass chưa có nút ẩn/hiện" src="https://github.com/user-attachments/assets/d058a0fc-0e00-43b3-8c82-619a330e3eb1" /> | <img width="600" alt="Tiêu đề phụ PawPass viết thường chữ đầu" src="https://github.com/user-attachments/assets/f07d2ea7-6b71-479b-bcba-11f409633a13" /> |
 
-**Phản hồi của nhóm PawPass** ([bình luận 28/11]([<LINK_PHAN_HOI>)](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575):
+**Phản hồi của nhóm PawPass** ([bình luận 28/11](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575)):
 
 | # | Quyết định | Lý do / cách sửa |
 | :-: | :-: | :--- |
