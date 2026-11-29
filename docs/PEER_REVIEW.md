@@ -22,7 +22,8 @@ Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Bài cho nhóm Đ�
 | Nhóm được đánh giá | Người viết | Bài đánh giá | Ngày | Phản hồi của nhóm |
 | :--- | :--- | :--- | :--- | :--- |
 | PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | **Đã trả lời** ([28/11](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575)): làm góp ý 1 trong [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27) (`Closes #23`), không làm góp ý 2 và có ghi lý do |
-| Let's Talk (nhóm 3) | Sanh | [Issue #71 trên repo Let's Talk](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71) | 27/11/2026 (thử web ngày 26/11) | Chưa có (đến thời điểm viết) |
+| Let's Talk (nhóm 3 của Phát) | Sanh | [Issue #71 trên repo Let's Talk](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71) | 27/11/2026 (thử web ngày 26/11) | **Đã trả lời** ([29/11](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71#issuecomment-7255768598)): cả 9 góp ý để làm sau, ghi lại trong [PR #79](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/pull/79) của họ; issue giữ mở làm danh sách việc cần cải thiện |
+
 | Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Góp ý gửi trực tiếp; hai nhóm trao đổi góp ý cùng lúc (bài nhóm Đạt đánh giá FocusFlow ở phần B) |
 
 Khi nhóm nhận góp ý trả lời trong issue hoặc nối pull request sửa vào issue, nhóm sẽ bổ sung đường dẫn vào bảng này.
@@ -137,7 +138,16 @@ Bài này là nội dung đã đăng ở [Issue #71 trên repo Let's Talk](https
 | 8 | Trang kết thúc | Chỉ có lời chúc chung "Great Conversations!", không cho biết ván vừa chơi chủ đề gì, hoàn thành bao nhiêu lượt, bỏ qua bao nhiêu lượt | Thêm một dòng tóm tắt, ví dụ "Friends · 10 lượt hoàn thành · 3 lượt bỏ qua" | Nên chỉnh |
 | 9 | Khung chọn chủ đề và số lượt | Nhãn "STEP 1 OF 2" khó hiểu vì cả hai bước nằm chung một khung, chọn xong bước 1 nhãn vẫn giữ nguyên | Bỏ nhãn, hoặc đánh số 1 và 2 cạnh hai tiêu đề | Nên chỉnh |
 
-**Trao đổi với nhóm được đánh giá:** người đánh giá nhận xét các lỗi này không dễ sửa gọn trong thời gian ngắn, nên nhóm không cần sửa hết mà có thể xem danh sách như hướng cải thiện cho các phiên bản sau.
+**Trao đổi với nhóm được đánh giá:** người đánh giá nhận xét các lỗi này không dễ sửa gọn trong thời gian ngắn, nên nhóm không cần sửa hết mà có thể xem danh sách như hướng cải thiện cho các phiên bản sau. Ngày 29/11/2026, Nam [nhắc nhóm](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71#issuecomment-7253030074) trả lời từng góp ý. Cùng ngày, nhóm Let's Talk [trả lời trong issue](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71#issuecomment-7255768598) bằng bảng quyết định và ghi nguyên văn bài đánh giá vào repo của họ ([PR #79](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/pull/79), file `docs/peer-review/received-feedback.md`):
+
+| # | Góp ý | Quyết định của Let's Talk | Lý do (theo bình luận của nhóm) |
+| :-: | :--- | :-: | :--- |
+| 1 | Máy chủ chậm, web đứng im | Làm sau | Trong ván đã có thông báo "đang tải" và dòng giải thích máy chủ có thể đang thức dậy sau 6 giây (PR #69 của họ, từ góp ý của nhóm khác); thông báo ở trang chủ, giới hạn chờ kèm nút Thử lại và mở khóa nút Exit chưa kịp làm trước hạn nộp |
+| 2 – 7, 9 | Điện thoại xoay ngang, ngôi sao đè chữ, nút Exit đè nhãn chủ đề, "ExFriends", thanh cuộn trắng, báo lỗi mất mạng, nhãn "STEP 1 OF 2" | Làm sau | Chưa kịp sửa trước hạn nộp; nhóm ghi lại hướng sửa giống đề xuất trong bài |
+| 8 | Tóm tắt ở trang kết thúc | Làm sau | Không mâu thuẫn với PRD của họ (chỉ hiện số lượt, không chấm điểm); chưa kịp làm trước hạn nộp |
+
+Không có góp ý nào bị từ chối. Nhóm Let's Talk không dùng `Closes #71` vì chưa sửa xong góp ý nào và giữ issue mở làm danh sách việc cần cải thiện.
+
 
 ---
 
