@@ -5,7 +5,7 @@ Tài liệu này ghi lại Task 5 của đồ án cuối kỳ:
 - **Phần A:** các bài đánh giá nhóm chúng tôi viết cho các nhóm khác (Task 5a). Bài cho nhóm PawPass và nhóm Let's Talk đã được đăng thành issue công khai trên repo của hai nhóm đó (bảng A.0).
 - **Phần B:** các góp ý nhóm chúng tôi nhận được và cách nhóm xử lý (Task 5b).
 
-Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Mỗi mục chấm từ 1 (kém) đến 5 (xuất sắc) kèm một nhận xét ngắn giải thích điểm.
+Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Bài cho nhóm Đạt chấm từng mục từ 1 (kém) đến 5 (xuất sắc) kèm một nhận xét ngắn giải thích điểm; bài cho PawPass và Let's Talk ghi điểm mạnh và đề xuất theo từng màn hình, kèm ảnh.
 
 | Tiêu chí | Nội dung đánh giá |
 | :--- | :--- |
@@ -23,7 +23,7 @@ Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Mỗi mục chấm 
 | :--- | :--- | :--- | :--- | :--- |
 | PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | **Đã trả lời** ([28/11](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575)): làm góp ý 1 trong [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27) (`Closes #23`), không làm góp ý 2 và có ghi lý do |
 | Let's Talk (nhóm 3) | Sanh | [Issue #71 trên repo Let's Talk](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71) | 27/11/2026 (thử web ngày 26/11) | Chưa có (đến thời điểm viết) |
-| Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Nhóm Đạt đã gửi bài đánh giá cho FocusFlow (phần B) |
+| Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Góp ý gửi trực tiếp; hai nhóm trao đổi góp ý cùng lúc (bài nhóm Đạt đánh giá FocusFlow ở phần B) |
 
 Khi nhóm nhận góp ý trả lời trong issue hoặc nối pull request sửa vào issue, nhóm sẽ bổ sung đường dẫn vào bảng này.
 
