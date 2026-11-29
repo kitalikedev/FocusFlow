@@ -1,10 +1,10 @@
 # Báo cáo sprint và báo cáo cá nhân
 
-Đề bài yêu cầu mỗi sinh viên nộp **Self-Report cho cả 5 sprint**. Thiếu hoặc nộp trễ sẽ bị trừ 10 % điểm nhóm. Biên bản họp nằm trong [Issue #23](https://github.com/kitalikedev/FocusFlow/issues/23).
+Đề bài yêu cầu mỗi sinh viên nộp **Self-Report cho cả 5 sprint**. Thiếu hoặc nộp trễ sẽ bị trừ 10 % điểm nhóm. Biên bản họp nằm trong [`docs/MEETING_NOTES.md`](../MEETING_NOTES.md) (theo dõi ở [Issue #23](https://github.com/kitalikedev/FocusFlow/issues/23)).
 
 ## Báo cáo chung của nhóm
 
-[`sprints.md`](sprints.md) là báo cáo chung cho cả 5 sprint (mục tiêu, việc đã làm của từng người, kết quả, khó khăn):
+[`sprints.md`](sprints.md) là báo cáo chung cho 5 sprint chính và Sprint 6 (sprint ngắn sau bản chấm thử) (mục tiêu, việc đã làm của từng người, kết quả, khó khăn):
 
 | Sprint | Thời gian | Nội dung chính |
 | :-: | :--- | :--- |
