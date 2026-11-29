@@ -94,7 +94,7 @@ flowchart LR
     PR -.-> Preview["Vercel preview<br/>for each PR"]
 ```
 
-- `main` is protected by a ruleset: changes only through a pull request, 1 approval, squash merge, and the `ci` check must pass.
-- Every task is a GitHub Issue with an assignee and a milestone; pull requests link their issue with `Closes #N`.
+- `main` is protected by a ruleset: changes only through a pull request, 1 approval, squash merge, and the `ci` check must pass. The leader has admin rights and merged most of his own pull requests with the bypass after an automated Copilot review; after the second trial grading (27/11) the pull requests of the other members waited for an approval (#99, #102), while the leader's #104 was still merged with the bypass.
+- Issues and milestones were created from 17/11; before that, tasks were split in the meeting notes. From 26/11 most tasks are GitHub Issues with an assignee and a milestone, and pull requests link their issue with `Closes #N`.
 - Commit messages are short sentences that say what changed, for example `Add landing page and site menu` or `Fix flaky page title tests`.
 - Team members work in GitHub Codespaces, so everyone has the same Node.js version and tools.
