@@ -21,7 +21,7 @@ Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Mỗi mục chấm 
 
 | Nhóm được đánh giá | Người viết | Bài đánh giá | Ngày | Phản hồi của nhóm |
 | :--- | :--- | :--- | :--- | :--- |
-| PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | Chưa có (đến thời điểm viết) |
+| PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | **Đã trả lời** ([28/11]([<LINK_PHAN_HOI>)](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575): làm góp ý 1 trong [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27) (`Closes #23`), không làm góp ý 2 và có ghi lý do |
 | Let's Talk (nhóm 3) | Sanh | [Issue #71 trên repo Let's Talk](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71) | 27/11/2026 (thử web ngày 26/11) | Chưa có (đến thời điểm viết) |
 | Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Nhóm Đạt đã gửi bài đánh giá cho FocusFlow (phần B) |
 
@@ -72,35 +72,40 @@ Khi nhóm nhận góp ý trả lời trong issue hoặc nối pull request sửa
 
 ### A.2 Đánh giá nhóm PawPass
 
-Bài này là nội dung đã đăng ở [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23), kèm 11 ảnh chụp. Nó thay cho bản chấm điểm 1 – 5 từng mục viết trước đó, vì bản cũ chưa dựa trên việc mở từng màn hình của PawPass. Bản đăng đã được bổ sung trong ngày 27/11/2026 sau khi thử thêm trên điện thoại và bằng bàn phím.
+Bài đăng ở [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23). Bản đầu (27/11) chỉ nêu một lỗi lặp ở 4 màn hình: font viết tay thiếu dấu tiếng Việt ở Đăng nhập, Trang chủ, Tìm kiếm, Thú cưng và Tài khoản. Thảo Anh thử lại toàn bộ trang và viết bản dưới đây theo đủ 3 tiêu chí của đề.
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Dự án | PawPass, hồ sơ thú cưng ([https://pawpass-hosothucung-web.vercel.app/](https://pawpass-hosothucung-web.vercel.app/)) |
-| Người đánh giá | Thảo Anh, đại diện nhóm FocusFlow (24SE1) |
-| Thiết bị đã thử | Laptop (trình duyệt Microsoft Edge) và giao diện điện thoại 375 px (DevTools) |
-| Ngày thử | 27/11/2026 |
-| Trang đã xem | Trang chủ (`#/dashboard`), Thú cưng (`#/pets`), Tìm kiếm (`#/search`), Tài khoản (`#/account`), Đăng nhập (`#/login`), cửa sổ Thêm thú cưng |
+| Dự án | PawPass, hồ sơ thú cưng ([pawpass-hosothucung-web.vercel.app](https://pawpass-hosothucung-web.vercel.app/)) |
+| Người đánh giá | Thảo Anh, nhóm FocusFlow (24SE1) |
+| Thiết bị | Laptop (Chrome), giao diện máy tính và giả lập iPhone 16 (393 × 852 px) |
+| Trang đã xem | Đăng nhập, Thú cưng, Tìm kiếm, Tài khoản, cửa sổ Thêm thú cưng |
 
 **Điểm mạnh**
 
-1. **Thẩm mỹ và thân thiện (máy tính và điện thoại):** tông màu kem và nâu ấm áp kết hợp hình minh họa thú cưng sinh động ở mọi trang, tạo cảm giác gần gũi, dễ chịu.
-2. **Bố cục rõ ràng trên máy tính:** thanh điều hướng ngang chia 4 khu vực (Trang chủ, Thú cưng, Tìm kiếm, Tài khoản) kèm biểu tượng; các khối thông tin ở Trang chủ và Tài khoản được đóng khung cân đối, dễ quan sát.
-3. **Tương thích tốt ở 375 px:** thanh điều hướng tự chia thành 2 hàng (logo và nút đăng xuất ở hàng trên, 4 nút menu chính ở hàng dưới), nút to dễ chạm; cửa sổ Thêm thú cưng co vừa chiều ngang và không tràn viền.
-4. **Hỗ trợ điều hướng bằng bàn phím:** khi nhấn `Tab` qua các nút trên menu và các ô nhập trong form Thêm thú cưng, hệ thống hiện viền cam nổi bật nên dễ biết đang chọn ở đâu.
+1. **Thẩm mỹ:** bảng màu kem, nâu, vàng mật ong cùng hình chó mèo vẽ tay giữ đều trên mọi trang.
+2. **Dễ dùng:** menu tô vàng tab đang chọn; trên iPhone 16, 4 nút menu nằm gọn trên một hàng.
+3. **Thân thiện:** câu chữ gần gũi ("Mỗi bé có một cuốn sổ riêng") và trạng thái trống có minh họa.
+4. **Form rõ ràng:** Thêm thú cưng 2 cột trên máy tính, 1 cột trên điện thoại, có dấu `*` cho trường bắt buộc và ví dụ trong từng ô.
 
-**Đề xuất cải thiện** (người đánh giá nêu là góp ý nhỏ cho các bản cập nhật sau, không yêu cầu sửa gấp)
+**Đề xuất cải thiện**
 
-| # | Màn hình / trang | Thiết bị | Thành phần | Vấn đề đã thấy | Cách sửa đề xuất | Mức ưu tiên |
-| :-: | :--- | :--- | :--- | :--- | :--- | :---: |
-| 1 | Đăng nhập (`#/login`) | Điện thoại 375 px | Dòng chào phía trên và mô tả dưới tiêu đề | Font chữ viết tay chưa hỗ trợ đủ dấu tiếng Việt ở câu "xin chào, người nuôi thú cưng!" và "Mở lại sổ của các bé.", nên các ký tự có dấu rơi về font hệ thống và lệch nét | Đổi sang font viết tay trên Google Fonts có đủ bảng mã tiếng Việt (Patrick Hand, Mali, Itim hoặc Pangolin) và khai báo đủ subset `vietnamese` | Thấp |
-| 2 | Trang chủ (`#/dashboard`) | Máy tính và điện thoại | Lời chào phía trên tiêu đề chính | Dòng "Chào buổi trưa, AnhTe!" và "Chào buổi chiều, AnhTe!" bị trộn giữa font viết tay và font dự phòng ở các chữ có dấu | Áp dụng cùng bộ font ở dòng 1 cho thẻ lời chào | Thấp |
-| 3 | Tìm kiếm (`#/search`) | Máy tính và điện thoại | Tiêu đề phụ và lời thoại cạnh linh vật | Cụm "lục lại sổ" và câu "Gõ vài chữ, các bé sẽ đi tìm giúp bạn..." lệch nét ở các chữ có dấu thanh và dấu mũ | Áp dụng cùng bộ font cho tiêu đề phụ và khung thoại | Thấp |
-| 4 | Thú cưng (`#/pets`) và Tài khoản (`#/account`) | Máy tính và điện thoại | Tiêu đề phụ phía trên tiêu đề chính | Cụm "tủ hồ sơ" và "chủ sổ" rơi về font mặc định ở các chữ có dấu, làm giảm tính đồng nhất | Áp dụng cùng bộ font cho toàn bộ tiêu đề phụ | Thấp |
+| # | Tiêu chí | Ở đâu | Vấn đề | Cách sửa | Ưu tiên |
+| :-: | :--- | :--- | :--- | :--- | :-: |
+| 1 | Dễ dùng | Ô Mật khẩu, trang Đăng nhập | Không có nút ẩn/hiện, dễ gõ nhầm trên bàn phím điện thoại mà không kiểm tra lại được | Thêm nút ẩn/hiện, áp dụng cả cho Đăng ký và Đổi mật khẩu | Trung bình |
+| 2 | Thẩm mỹ | Tiêu đề phụ ở mọi trang | "xin chào, người nuôi thú cưng!", "tủ hồ sơ", "lục lại sổ", "chủ sổ" viết thường chữ đầu, khác các câu còn lại | Viết hoa chữ cái đầu | Thấp |
 
-Ảnh chụp trong issue: trang Đăng nhập, Trang chủ (kèm viền cam khi điều hướng bằng `Tab`), Tìm kiếm, Thú cưng và Tài khoản, và cửa sổ Thêm thú cưng ở 375 px, mỗi ảnh có chú thích vị trí lỗi hoặc điểm tốt.
+| Ảnh #1 | Ảnh #2 |
+| :---: | :---: |
+| <img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/d058a0fc-0e00-43b3-8c82-619a330e3eb1" />
+| <img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/f07d2ea7-6b71-479b-bcba-11f409633a13" />
 
-**Trao đổi với nhóm được đánh giá:** issue mời nhóm trả lời và nối pull request sửa vào issue (`Closes #<số>`) để hai bên có dấu vết trao đổi. Đến thời điểm viết, issue chưa có bình luận nào.
+**Phản hồi của nhóm PawPass** ([bình luận 28/11]([<LINK_PHAN_HOI>)](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575):
+
+| # | Quyết định | Lý do / cách sửa |
+| :-: | :-: | :--- |
+| 1 | Đã làm | Thêm ô tích "Hiện mật khẩu" ở Đăng nhập, Đăng ký, Đổi mật khẩu (ô tích có nhãn để trình đọc màn hình đọc được). [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27), `Closes #23` |
+| 2 | Không làm | Tiêu đề phụ dùng font viết tay như ghi chú trên cuốn sổ, nhóm chủ ý viết thường theo thiết kế đã duyệt |
 
 ### A.3 Đánh giá nhóm Let's Talk (nhóm 3)
 
