@@ -124,7 +124,7 @@ Bản chấm thử thứ hai (27/11/2026, commit `ecfa63c`): **8.25 / 10**.
 | Sửa link phản hồi PawPass và bảng ảnh | #103, PR #104 | Nam |
 | Ghi đúng quy trình GitHub trong README, thêm lần chấm thử 27/11; cập nhật số liệu, milestone và biên bản; lưu file góp ý gốc của nhóm Đạt và ghi góp ý của PawPass (nhóm Triết) giống nhau ở biên bản Buổi 6 và `docs/PEER_REVIEW.md` | #106 | Nam |
 
-Đang làm: nhắc nhóm Let's Talk (nhóm Phát) trả lời trong issue của họ (Sanh).
+Nhóm Let's Talk (nhóm Phát) đã trả lời đủ 9 góp ý trong issue #71 của họ ngày 29/11 (cả 9 để làm sau); đã ghi vào `docs/PEER_REVIEW.md` mục A.3.
 
 ---
 
