@@ -1,6 +1,6 @@
-# Báo cáo 5 sprint của nhóm
+# Báo cáo sprint của nhóm
 
-Nhóm làm việc trong 5 sprint, từ 05/11 đến 26/11/2026. Biên bản họp: [Issue #23](https://github.com/kitalikedev/FocusFlow/issues/23). Self-report của từng thành viên nằm trong [`self-reports/`](self-reports/).
+Nhóm làm việc trong 5 sprint, từ 05/11 đến 26/11/2026, thêm một sprint ngắn thứ 6 (26/11 – 27/11) sau bản chấm thử đầu tiên, và sửa tiếp ngày 28/11 – 29/11 sau bản chấm thử thứ hai. Biên bản họp: [`docs/MEETING_NOTES.md`](../MEETING_NOTES.md) (theo dõi ở [Issue #23](https://github.com/kitalikedev/FocusFlow/issues/23)). Self-report của từng thành viên nằm trong [`self-reports/`](self-reports/).
 
 | Sprint | Thời gian | Nội dung chính |
 | :-: | :--- | :--- |
@@ -9,6 +9,7 @@ Nhóm làm việc trong 5 sprint, từ 05/11 đến 26/11/2026. Biên bản họ
 | 3 | 13/11 – 17/11/2026 | Website nhiều trang |
 | 4 | 18/11 – 20/11/2026 | Giám sát, hiệu năng, dữ liệu mẫu, giao diện mới |
 | 5 | 21/11 – 26/11/2026 | Hoàn thiện và nộp bài |
+| 6 | 26/11 – 27/11/2026 | Sửa theo bản chấm thử và chuyển sang Next.js |
 
 ## Sprint 1: Đặc tả và nền tảng
 

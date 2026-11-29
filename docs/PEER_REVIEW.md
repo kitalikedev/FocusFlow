@@ -5,7 +5,7 @@ Tài liệu này ghi lại Task 5 của đồ án cuối kỳ:
 - **Phần A:** các bài đánh giá nhóm chúng tôi viết cho các nhóm khác (Task 5a). Bài cho nhóm PawPass và nhóm Let's Talk đã được đăng thành issue công khai trên repo của hai nhóm đó (bảng A.0).
 - **Phần B:** các góp ý nhóm chúng tôi nhận được và cách nhóm xử lý (Task 5b).
 
-Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Mỗi mục chấm từ 1 (kém) đến 5 (xuất sắc) kèm một nhận xét ngắn giải thích điểm.
+Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Bài cho nhóm Đạt chấm từng mục từ 1 (kém) đến 5 (xuất sắc) kèm một nhận xét ngắn giải thích điểm; bài cho PawPass và Let's Talk ghi điểm mạnh và đề xuất theo từng màn hình, kèm ảnh.
 
 | Tiêu chí | Nội dung đánh giá |
 | :--- | :--- |
@@ -23,7 +23,7 @@ Mỗi bài đánh giá dùng ba tiêu chí trong đề bài. Mỗi mục chấm 
 | :--- | :--- | :--- | :--- | :--- |
 | PawPass | Thảo Anh (đại diện nhóm FocusFlow) | [Issue #23 trên repo PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23) | 27/11/2026 | **Đã trả lời** ([28/11](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575)): làm góp ý 1 trong [PR #27](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/27) (`Closes #23`), không làm góp ý 2 và có ghi lý do |
 | Let's Talk (nhóm 3) | Sanh | [Issue #71 trên repo Let's Talk](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/71) | 27/11/2026 (thử web ngày 26/11) | Chưa có (đến thời điểm viết) |
-| Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Nhóm Đạt đã gửi bài đánh giá cho FocusFlow (phần B) |
+| Nhóm của Đạt (ứng dụng quản lý chi tiêu) | Cả nhóm FocusFlow | Gửi trực tiếp cho Đạt (mục A.1), chưa có issue trên repo của nhóm | - | Góp ý gửi trực tiếp; hai nhóm trao đổi góp ý cùng lúc (bài nhóm Đạt đánh giá FocusFlow ở phần B) |
 
 Khi nhóm nhận góp ý trả lời trong issue hoặc nối pull request sửa vào issue, nhóm sẽ bổ sung đường dẫn vào bảng này.
 
@@ -147,12 +147,12 @@ Bài này là nội dung đã đăng ở [Issue #71 trên repo Let's Talk](https
 
 | Nhóm | Người đánh giá | Dự án của nhóm | Thiết bị | Ngày | Đường dẫn bài đánh giá |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Nhóm của Đạt | Đạt | Ứng dụng quản lý chi tiêu | Laptop của bạn Đạt | 21/11/2026 | File `review-sương-sương.pdf` (2 trang, 6 góp ý, kèm ảnh chụp) |
-| Nhóm PawPass | Nhóm PawPass | PawPass | Laptop | 21/11 – 22/11/2026 | Góp ý trực tiếp; nội dung tương tự góp ý của nhóm Đạt (trùng các góp ý ở bảng B.2) |
+| Nhóm của Đạt | Đạt | Ứng dụng quản lý chi tiêu | Laptop của bạn Đạt | 21/11/2026 | [Bản góp ý gốc của nhóm Đạt](peer-review/gop-y-nhom-dat.pdf) (PDF, 2 trang, 6 góp ý, kèm ảnh chụp) |
+| Nhóm 4 của Triết (PawPass) | Triết | PawPass | Laptop | 21/11 – 22/11/2026 | Góp ý trực tiếp: trùng các góp ý 1 – 6 của nhóm Đạt, thêm góp ý 7 về giao diện workspace và theme (biên bản Buổi 6) |
 
 ### B.2 Quyết định
 
-Cả nhóm đọc từng góp ý cùng nhau và quyết định có thay đổi dự án hay không. Hai nhóm góp ý cho FocusFlow nêu các điểm tương tự nhau, nên mỗi dòng dưới đây ghi cả hai nhóm.
+Cả nhóm đọc từng góp ý cùng nhau và quyết định có thay đổi dự án hay không. Hai nhóm góp ý cho FocusFlow nêu các điểm tương tự nhau, nên các dòng 1 đến 6 ghi cả hai nhóm; dòng 7 là góp ý riêng của nhóm PawPass.
 
 | # | Góp ý | Từ nhóm | Quyết định | Đã thay đổi gì (pull request) hoặc lý do không làm |
 | :-: | :--- | :--- | :---: | :--- |
@@ -162,12 +162,13 @@ Cả nhóm đọc từng góp ý cùng nhau và quyết định có thay đổi 
 | 4 | Sang trang khác vẫn nghe tiếng nhạc; nếu giữ như vậy thì ít nhất cần nút bật/tắt, chuyển bài, âm lượng ở trang khác, giống Spotify | Nhóm của Đạt, nhóm PawPass | Đã làm | Nhạc chạy tiếp là chủ ý (workspace luôn chạy nền để timer và nhạc không ngắt khi xem các trang website), nhưng ở các trang website chưa có cách điều khiển. **Cách sửa:** thêm thanh nhạc nhỏ ở góc dưới các trang website khi có bài đang có trong danh sách phát: tạm dừng/phát, bài trước/sau, âm lượng, tên bài. Cần bổ sung một mục vào PRD. Pull request: [#51](https://github.com/kitalikedev/FocusFlow/pull/51) (Phú) |
 | 5 | Nên có chỉnh tốc độ âm thanh cho lofi | Nhóm của Đạt, nhóm PawPass | Không làm lúc này | Nhạc lofi trong app là stream trực tiếp của YouTube (chỉ phát đúng tốc độ thật, không đổi tốc độ được) và âm Lofi tạo bằng Web Audio là vòng lặp cố định; đổi tốc độ không phải tính năng trong PRD. Ghi vào hướng phát triển. |
 | 6 | Với link YouTube: có danh sách link đánh dấu yêu thích hoặc lưu lại, có ảnh bìa thumbnail | Nhóm của Đạt, nhóm PawPass | Làm một phần | **Ảnh bìa:** thêm vào danh sách phát (gộp với góp ý 2). **Danh sách yêu thích:** hiện danh sách phát đã được lưu trên máy của người dùng; yêu thích có đồng bộ giữa các thiết bị cần thêm bảng database và sửa PRD nên để vào hướng phát triển. |
+| 7 | Giao diện trang chủ đẹp, chuẩn cấu trúc, web mượt và chức năng ổn; nhưng giao diện workspace (`/app`) "kiểu high tech nhưng mà chưa tới", đặc biệt phần theme chưa đẹp | Nhóm PawPass | Không làm lúc này | Ghi nhận và đưa vào hướng phát triển: cập nhật thêm bộ theme đa dạng hơn ở giai đoạn tiếp theo (quyết định trong biên bản Buổi 6). |
 
 ### B.3 Trước và sau
 
 Với mỗi thay đổi người dùng nhìn thấy được, thêm một ảnh chụp trước và một ảnh chụp sau.
 
-Ảnh "trước" lấy từ bài đánh giá của nhóm Đạt; ảnh "sau" chụp trên production ngày 22/11/2026 sau khi PR #51 đã merge.
+Ảnh "trước" lấy từ [bài đánh giá của nhóm Đạt](peer-review/gop-y-nhom-dat.pdf); ảnh "sau" chụp trên production ngày 22/11/2026 sau khi PR #51 đã merge.
 
 | Thay đổi | Trước | Sau |
 | :--- | :---: | :---: |

@@ -4,7 +4,7 @@ Roles, plan and milestones, wireframes and the GitHub workflow of the team. The 
 
 ## 1. Roles and responsibilities
 
-The team met at the start of the project to agree on the roles below. The meeting notes are in [`MEETING_NOTES.md`](MEETING_NOTES.md) (tracked in [Issue #23](https://github.com/kitalikedev/FocusFlow/issues/23)). The work was done in 5 sprints; the report of the 5 sprints is in [`docs/reports/sprints.md`](reports/sprints.md).
+The team met at the start of the project to agree on the roles below. The meeting notes are in [`MEETING_NOTES.md`](MEETING_NOTES.md) (tracked in [Issue #23](https://github.com/kitalikedev/FocusFlow/issues/23)). The work was done in 5 sprints and a short sixth sprint after the first trial grading (26/11 – 27/11), followed by fixes after the second trial grading (28/11 – 29/11); the sprint report is in [`docs/reports/sprints.md`](reports/sprints.md).
 
 | Member | Role | Main responsibilities |
 | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ The team met at the start of the project to agree on the roles below. The meetin
 
 ## 2. Plan and milestones
 
-The work was split into GitHub Milestones, each with its own issues and deadline.
+The work was split into GitHub Milestones, each with its own issues and deadline. The milestones were created on GitHub on 17/11 (Milestone 5 on 18/11, Milestone 6 on 26/11), after sprints 1 to 3 had been planned in the meeting notes; their deadlines follow the sprint plan.
 
 ```mermaid
 gantt
@@ -38,17 +38,22 @@ gantt
     Website redesign                        :done, c1, 2026-11-19, 2d
     Lighthouse audits and fixes             :done, c2, 2026-11-19, 3d
     section Delivery
-    Report, video, peer review              :active, d1, 2026-11-21, 6d
+    Report, video, peer review              :done, d1, 2026-11-21, 6d
     Peer review deadline                    :milestone, m1, 2026-11-26, 0d
+    section Grading fixes
+    Next.js, schema review, manual tests    :done, g1, 2026-11-26, 2d
+    Second trial grading                    :milestone, m2, 2026-11-27, 0d
+    Fixes after the second grading          :done, g2, 2026-11-28, 2d
 ```
 
-| Milestone | Content | Deadline |
-| :--- | :--- | :--- |
-| 1. Multi-page routing | Website pages, landing page, wireframes, meeting notes | 20/11/2026 |
-| 2. Tracking and logging | Google Analytics, Sentry | done |
-| 3. Seed data and README | Demo data, this report | done with this report |
-| 4. Lighthouse | Audits and fixes | done |
-| 5. Peer review | Reviews of other teams, changes from feedback | 26/11/2026 |
+| Milestone | Content | Created | Deadline |
+| :--- | :--- | :--- | :--- |
+| 1. Multi-page routing | Website pages, landing page, wireframes, meeting notes | 17/11/2026 | 20/11/2026 |
+| 2. Tracking and logging | Google Analytics, Sentry | 17/11/2026 | 20/11/2026 |
+| 3. Seed data and README | Demo data, the project report | 17/11/2026 | 26/11/2026 |
+| 4. Lighthouse | Audits and fixes | 17/11/2026 | 26/11/2026 |
+| 5. Peer review | Reviews of other teams, changes from feedback | 18/11/2026 | 26/11/2026 |
+| 6. Next.js and grading fixes | Move to Next.js, fixes from the trial gradings | 26/11/2026 | 29/11/2026 |
 
 
 ## 3. Wireframes
@@ -89,7 +94,7 @@ flowchart LR
     PR -.-> Preview["Vercel preview<br/>for each PR"]
 ```
 
-- `main` is protected by a ruleset: changes only through a pull request, 1 approval, squash merge, and the `ci` check must pass.
-- Every task is a GitHub Issue with an assignee and a milestone; pull requests link their issue with `Closes #N`.
+- `main` is protected by a ruleset: changes only through a pull request, 1 approval, squash merge, and the `ci` check must pass. The leader has admin rights and merged most of his own pull requests with the bypass after an automated Copilot review; after the second trial grading (27/11) the pull requests of the other members waited for an approval (#99, #102), while the leader's #104 was still merged with the bypass.
+- Issues and milestones were created from 17/11; before that, tasks were split in the meeting notes. From 26/11 most tasks are GitHub Issues with an assignee and a milestone, and pull requests link their issue with `Closes #N`.
 - Commit messages are short sentences that say what changed, for example `Add landing page and site menu` or `Fix flaky page title tests`.
 - Team members work in GitHub Codespaces, so everyone has the same Node.js version and tools.

@@ -50,8 +50,8 @@ Toàn bộ hệ thống tài liệu đặc tả kỹ thuật cốt lõi đã ho�
 ## 4. Trạng thái Kho Lưu Trữ (Git & GitHub)
 
 * **Remote:** `https://github.com/kitalikedev/FocusFlow.git`
-* **`main`:** commit gần nhất `cd244f5` (PR #58). Các mốc chính: PR #1 (Phase 0), #5 (Phase 1), #6 (Phase 2), #9 đến #16 (Phase 3 và hoàn thiện giao diện), #17 (chặn file env, dọn mã), #24 và #27 và #28 (website nhiều trang), #29 (Google Analytics và Sentry), #33 (sửa test tiêu đề trang chạy không ổn định), #35 (báo cáo Lighthouse lần đo trước), #36 (sửa lỗi Lighthouse ở trang chủ), #38 (dữ liệu mẫu `seed.sql`), #39 (wireframe), #41 (điều khiển nhạc YouTube), #42 (giao diện mới cho các trang website), #43 (website mặc theme và ảnh workspace), #44 (carousel ảnh demo, chấm chọn theme mới, ảnh theme trên trang Themes), #45 (báo cáo Lighthouse v2), #46 (sửa lofi radio, tách nhạc khỏi ambient, Zen không giật và tùy chọn chỉ còn thời gian, sửa Lighthouse), #47 (hiện Live cho stream trực tiếp, ô mục tiêu đủ rộng khi đồng hồ ở góc), #50 (báo cáo dự án: README rút gọn, chi tiết tách sang `docs/FEATURES.md`, `SYSTEM_DESIGN.md`, `PROJECT_MANAGEMENT.md`, `MONITORING.md`, báo cáo 5 sprint `docs/reports/sprints.md`, file self-report từng người), #51 (sửa theo góp ý của nhóm Đạt: nút không nhảy khi bấm, hiện thời gian đã nghe cho stream trực tiếp, thanh nhạc nhỏ ở các trang website). Sau đó: #52, #54, #55, #56, #58 (self-report của Dũng, Phú, Sanh, Thảo Anh, Nam), #57 (biên bản họp `docs/MEETING_NOTES.md`). Cổng dev cố định: `5180`. Production: https://focus-flow-two-wheat.vercel.app.
-* **Quản lý công việc:** mỗi việc là một Issue gắn Milestone và người nhận; PR ghi `Closes #số` để Issue tự đóng khi merge. Milestone 1 (Multi-page routing, hạn 20/11/2026), 2 (Tracking and logging, đã xong), 3 (Seed data and README), 4 (Lighthouse), 5 (Peer review, hạn 26/11/2026). Các PR từ #24 trở đi đã liên kết Issue (#19, #20, #21, #22, #26, #34), các PR trước đó chưa có Issue.
+* **`main`:** đến 29/11/2026 có 70 PR đã merge (mới nhất PR #104). Các mốc chính: PR #1 (Phase 0), #5 (Phase 1), #6 (Phase 2), #9 đến #16 (Phase 3 và hoàn thiện giao diện), #17 (chặn file env, dọn mã), #24 và #27 và #28 (website nhiều trang), #29 (Google Analytics và Sentry), #33 (sửa test tiêu đề trang chạy không ổn định), #35 (báo cáo Lighthouse lần đo trước), #36 (sửa lỗi Lighthouse ở trang chủ), #38 (dữ liệu mẫu `seed.sql`), #39 (wireframe), #41 (điều khiển nhạc YouTube), #42 (giao diện mới cho các trang website), #43 (website mặc theme và ảnh workspace), #44 (carousel ảnh demo, chấm chọn theme mới, ảnh theme trên trang Themes), #45 (báo cáo Lighthouse v2), #46 (sửa lofi radio, tách nhạc khỏi ambient, Zen không giật và tùy chọn chỉ còn thời gian, sửa Lighthouse), #47 (hiện Live cho stream trực tiếp, ô mục tiêu đủ rộng khi đồng hồ ở góc), #50 (báo cáo dự án: README rút gọn, chi tiết tách sang `docs/FEATURES.md`, `SYSTEM_DESIGN.md`, `PROJECT_MANAGEMENT.md`, `MONITORING.md`, báo cáo 5 sprint `docs/reports/sprints.md`, file self-report từng người), #51 (sửa theo góp ý của nhóm Đạt: nút không nhảy khi bấm, hiện thời gian đã nghe cho stream trực tiếp, thanh nhạc nhỏ ở các trang website). Sau đó: #52, #54, #55, #56, #58 (self-report của Dũng, Phú, Sanh, Thảo Anh, Nam), #57 (biên bản họp `docs/MEETING_NOTES.md`). Sau buổi chấm thử 22/11: #68 đến #91 (Milestone 6: Next.js, Route Handler, rà soát lược đồ, kiểm thử thủ công, Lighthouse v3), #92 đến #97 (self-report Sprint 6); sau buổi chấm thử 27/11: #99, #101, #102, #104. Cổng dev cố định: `5180`. Production: https://focus-flow-two-wheat.vercel.app.
+* **Quản lý công việc:** Issue và Milestone được tạo trên GitHub từ 17/11/2026; trước đó việc được chia trong biên bản họp. Mỗi việc là một Issue gắn Milestone và người nhận; PR ghi `Closes #số` để Issue tự đóng khi merge. 6 Milestone: 1 (Multi-page routing, hạn 20/11), 2 (Tracking and logging, hạn 20/11), 3 (Seed data and README, hạn 26/11), 4 (Lighthouse, hạn 26/11), 5 (Peer review, hạn 26/11), 6 (Next.js and grading fixes, hạn 29/11).
 * **Bảo vệ `main`:** Ruleset "Main Protection" (PR bắt buộc, 1 approval, chỉ Squash, linear history, chặn force push và xóa; admin bypass khi merge PR). Cần xác nhận ruleset đang Active và đã thêm status check `ci`.
 * **Dependabot:** các PR nâng toolchain (#2, #3, #25, #70) đã được đóng vì bước nhảy phiên bản lớn và lỗi cài đặt (lockfile); PR nâng `react-router` lên bản 7 chưa được thử. Các cảnh báo bảo mật còn lại xử lý trong PR nâng toolchain riêng sau hạn nộp.
 * **Keep-alive:** workflow `.github/workflows/keep-alive.yml` đã có 2 secret `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` và chạy thành công (lần chạy tay ngày 18/11/2026), lịch chạy định kỳ 3 ngày một lần.
@@ -83,7 +83,7 @@ Toàn bộ hệ thống tài liệu đặc tả kỹ thuật cốt lõi đã ho�
 | `src/features/quotes` | Hoàn tất: danh ngôn kiểu credits cuộn, mặc định tắt |
 | Bảo mật repo | Hook `.githooks/pre-commit` và `npm run check:secrets` (chạy cả trên CI) chặn file `.env` và khóa bí mật |
 
-Chỉ số hiện tại: lint 0/0, typecheck sạch, 62 file / 653 test xanh, build xanh; file JS chính `index` khoảng 65 KB gzip (ngưỡng 200 KB); thư viện Sentry nạp riêng sau khi trang chạy. Coverage chưa đo lại sau giao diện website mới.
+Chỉ số hiện tại: lint 0/0, typecheck sạch, 66 file / 677 test xanh (27/11), build xanh; file JS chính `index` khoảng 65 KB gzip (ngưỡng 200 KB); thư viện Sentry nạp riêng sau khi trang chạy. Coverage chưa đo lại sau giao diện website mới.
 
 ---
 
@@ -96,40 +96,43 @@ Chỉ số hiện tại: lint 0/0, typecheck sạch, 62 file / 653 test xanh, bu
 * **Phase 4 (hoàn thiện giao diện, âm thanh, hiệu ứng):** Phần lớn đã xong (PR #10 đến #16); chi tiết trong `docs/plans/phase-4-polish.md`.
 * **Website nhiều trang, theo dõi và ghi lỗi (Milestone 1 và 2):** Phần code đã xong và lên production (PR #24, #27, #28, #29), wireframe đã có (PR #39). Còn biên bản họp (Issue #23).
 * **Giao diện website:** Bản thiết kế lại đầu tiên đã merge (PR #42). Bản website mặc theme, ảnh workspace và animation đã merge (PR #43). Carousel, chấm theme và ảnh trên trang Themes đã merge (PR #44).
-* **Sửa âm thanh, Zen và Lighthouse:** đang ở nhánh `fix/audio-zen-lighthouse`; chi tiết trong `docs/plans/phase-4-polish.md` mục 8.
+* **Sửa âm thanh, Zen và Lighthouse:** đã merge (PR #46, #47).
+* **Sprint 6, sửa theo bản chấm thử 22/11 (Milestone 6):** chuyển sang Next.js và Route Handler (PR #69, #71), rà soát lược đồ và job CI cơ sở dữ liệu (PR #72, #73, #77), kiểm thử thủ công (PR #76, #80, #81), Lighthouse v3 và sửa hiệu năng (PR #87, #89, #90, #91).
 * **P2 (syncQueue, Google OAuth, PiP...) và E2E Playwright:** Chưa bắt đầu.
 
 ---
 
-## 7. Việc Đang Dang Dở
+## 7. Kết quả chấm thử và việc đang làm
 
-Không còn Issue nào mở; Milestone 1 đến 4 đã đóng hết các Issue (#19 đến #23, #26, #30, #31, #34). Tình trạng theo barem:
+Bản chấm thử thứ hai (27/11/2026, commit `ecfa63c`): **8.25 / 10**.
 
-| Phần barem | Tình trạng |
-| :--- | :--- |
-| Task 1: họp và phân vai, wireframe, kế hoạch, GitHub, quy trình | Xong: `docs/MEETING_NOTES.md`, `docs/wireframes/`, `docs/PROJECT_MANAGEMENT.md`, 5 Milestone, Issue và PR có liên kết |
-| Task 2: website nhiều trang, Tailwind, tương tác, responsive | Xong: 6 trang, ảnh trong README |
-| Task 3: schema, PostgreSQL, 2 trang động | Xong: ERD trong README, `supabase/migrations/`, trang Analytics và Themes, `supabase/seed.sql` |
-| Task 4: Lighthouse, GA và Sentry | Xong: đo lại trên production ngày 22/11 (Performance 95 – 100, các hạng mục khác 100, `docs/Lighthouse_v2_report.md` mục 11.5), GA4 và Sentry kèm ảnh |
-| Task 5a: đánh giá 2 nhóm khác | Xong: nhóm của Đạt (ứng dụng quản lý chi tiêu) và nhóm PawPass, Phần A của `docs/PEER_REVIEW.md` |
-| Task 5b: áp dụng góp ý nhận được | Xong: nhóm Đạt và nhóm PawPass góp ý tương tự nhau; làm 4 trên 6 góp ý (PR #51 của Phú), ghi lý do cho 2 góp ý không làm, có ảnh trước và sau |
-| Báo cáo README, video demo | Xong: README đủ 5 mục; link video demo trên Google Drive |
-| Self-report 5 sprint | Xong: 5 file trong `docs/reports/self-reports/` (PR #52, #54, #55, #56, #58) |
+| Phần barem | Điểm | Còn thiếu theo giảng viên |
+| :--- | :-: | :--- |
+| Task 1: họp và phân vai, wireframe, kế hoạch, GitHub, quy trình | 1 / 2 | Wireframe và kế hoạch được ghi lại muộn (1b, 1c); Issue chỉ dùng từ 17/11, commit chưa đều giữa các thành viên (1d); commit lớn, ít PR nối issue (1e) |
+| Task 2: website nhiều trang, Tailwind, tương tác, responsive | 3 / 3 | |
+| Task 3: schema, PostgreSQL, 2 trang động | 1.75 / 2 | Buổi rà soát lược đồ làm sau bản chấm thử, chưa có ý kiến của thành viên khác (3a) |
+| Task 4: Lighthouse, GA và Sentry | 1 / 1 | |
+| Task 5: đánh giá chéo, sửa theo góp ý | 1.5 / 2 | Góp ý cho PawPass chỉ xoay quanh lỗi font, nhóm Let's Talk chưa trao đổi lại (5a) |
 
-Việc còn lại ngoài Issue (không bắt buộc):
+Đã làm sau bản chấm 27/11 (Milestone 6):
 
-1. Video demo đang là file `.mov` trên Google Drive; đề yêu cầu tối thiểu 720p dạng MP4 và không quá 10 phút, nên kiểm tra lại định dạng và độ dài trước khi nộp.
-2. Kiểm tay chế độ đăng nhập trên production (đồng bộ, upload nền, lưu theme, task/note, analytics, gộp dữ liệu guest).
-3. Sentry đã nhận lỗi thật từ production (lỗi tải một file script của trang Themes sau khi có bản triển khai mới, vô hại); có thể đánh dấu Resolved.
+| Việc | Issue / PR | Người |
+| :--- | :--- | :--- |
+| Thay video demo | #98, PR #99 | Phú |
+| Cập nhật self-report Sprint 5 và 6 | PR #101 | Thảo Anh |
+| Đánh giá PawPass lần 2 và phản hồi của nhóm PawPass | #100, PR #102 | Thảo Anh |
+| Sửa link phản hồi PawPass và bảng ảnh | #103, PR #104 | Nam |
+| Ghi đúng quy trình GitHub trong README, thêm lần chấm thử 27/11; cập nhật số liệu, milestone và biên bản; lưu file góp ý gốc của nhóm Đạt và ghi góp ý của PawPass (nhóm Triết) giống nhau ở biên bản Buổi 6 và `docs/PEER_REVIEW.md` | #106 | Nam |
+
+Đang làm: nhắc nhóm Let's Talk (nhóm Phát) trả lời trong issue của họ (Sanh).
 
 ---
 
-## 8. Việc Cần Làm Tiếp Theo
+## 8. Việc Cần Làm Tiếp Theo (sau khi nộp)
 
-1. Video demo để ở Google Drive (định dạng `.mov`); kiểm tra link mở được cho người ngoài nhóm và video không quá 10 phút.
-2. Cập nhật PRD, ARCHITECTURE, API_DOCS theo bố cục và tính năng hiện tại (website nhiều trang, theo dõi và ghi lỗi, thanh nhạc ở trang website).
-3. Cài Node 22 (khớp `.nvmrc` và CI), rồi PR chore nâng toolchain (vitest, ESLint 9, typescript-eslint 8) và xử lý các PR Dependabot; chưa merge PR nâng `react-router` lên bản 7 trước khi nộp.
-4. Về sau: `syncQueue` (FR-23), Google OAuth (FR-03), xuất/nhập theme JSON, PiP (FR-28), E2E Playwright; hướng phát triển từ góp ý đánh giá chéo: chỉnh tốc độ phát và danh sách yêu thích đồng bộ cho nhạc.
+1. Cài Node 22 (khớp `.nvmrc` và CI), rồi PR chore nâng toolchain (vitest, ESLint 9, typescript-eslint 8) và xử lý các PR Dependabot.
+2. `syncQueue` (FR-23), Google OAuth (FR-03), xuất/nhập theme JSON, PiP (FR-28), E2E Playwright.
+3. Hướng phát triển từ góp ý đánh giá chéo: chỉnh tốc độ phát, danh sách nhạc yêu thích đồng bộ, bộ theme đa dạng hơn cho workspace.
 
 ---
 
@@ -147,4 +150,4 @@ Việc còn lại ngoài Issue (không bắt buộc):
 
 ---
 
-*Cập nhật lần cuối: 2026-11-22*
+*Cập nhật lần cuối: 2026-11-29*

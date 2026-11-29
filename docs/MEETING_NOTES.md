@@ -95,7 +95,7 @@
    - **Thảo Anh** đề xuất menu điều hướng gọn, dùng menu 3 gạch trên điện thoại.
    - Workspace chuyển sang `/app`, luôn chạy nền để timer và nhạc không bị ngắt khi chuyển trang.
 2. **Trang động.** Analytics đọc bảng `focus_sessions`; Themes đọc bảng `saved_themes`. Đủ yêu cầu 2 trang lấy dữ liệu từ database.
-3. **Quản lý việc trên GitHub.** Tạo 5 Milestone theo phần barem, mỗi việc một Issue có người nhận.
+3. **Quản lý việc trên GitHub.** Tạo 5 Milestone theo phần barem, mỗi việc một Issue có người nhận (Nam tạo trên GitHub ngày 17/11, cùng Issue #19 – #23).
 
 | Milestone               | Nội dung                                                   |
 | :---------------------- | :--------------------------------------------------------- |
@@ -175,9 +175,9 @@
 | Sửa lofi radio, Zen, Lighthouse; Live cho stream, ô mục tiêu  | Nam             | PR #46, #47                  |
 | Báo cáo README (Issue #31)                                    | Dũng, Nam duyệt | PR #48, #50                  |
 | Biên bản họp (Issue #23)                                      | Dũng            | Biên bản này                 |
-| Đánh giá UI/UX cho 2 nhóm khác, ghi vào `docs/PEER_REVIEW.md` | Cả nhóm         | \_\_\_\_                     |
+| Đánh giá UI/UX cho 2 nhóm khác, ghi vào `docs/PEER_REVIEW.md` | Cả nhóm         | `docs/PEER_REVIEW.md` phần A |
 | Sửa theo góp ý nhận được                                      | Cả nhóm         | PR #51                       |
-| Quay video demo                                               | \_\_\_\_        | \_\_\_\_                     |
+| Quay video demo                                               | Nam, Phú | Link đầu README; bản cuối ở PR #99 (Issue #98) |
 | Self-report 5 sprint                                          | Từng người      | `docs/reports/self-reports/` |
 
 ---
@@ -201,8 +201,9 @@
 | 5   | Nên có chỉnh tốc độ âm thanh cho lofi                                                    | Không làm lúc này | Stream trực tiếp của YouTube không đổi tốc độ được và âm Lofi Web Audio là vòng lặp cố định; ngoài phạm vi PRD, ghi vào hướng phát triển.                     |
 | 6   | Danh sách link YouTube yêu thích/đã lưu và ảnh bìa thumbnail                             | Làm một phần      | Đã thêm ảnh bìa vào danh sách phát; riêng danh sách yêu thích đồng bộ nhiều thiết bị cần thêm bảng database và sửa PRD nên để vào hướng phát triển.           |
 
-**Từ nhóm 4 của Triết:**
+**Từ nhóm 4 của Triết (PawPass):**
 
+- **Các góp ý trùng với nhóm Đạt:** nhóm Triết cũng nêu các góp ý 1 – 6 ở bảng trên; dùng chung quyết định và PR #51.
 - **Nội dung góp ý:** Giao diện trang chủ đẹp, chuẩn cấu trúc, web mượt mà và chức năng ổn; tuy nhiên giao diện phần app (`/app`) chưa tốt ("kiểu high tech nhưng mà chưa tới"), đặc biệt phần theme chưa được đẹp.
 - **Quyết định:** Không làm lúc này, ghi nhận để cập nhật thêm bộ theme đa dạng hơn ở giai đoạn phát triển tiếp theo (coming soon).
 
@@ -252,5 +253,5 @@ Giảng viên nhận xét lược đồ chỉ được viết một lần trong 
 
 | Việc                                                                                 | Người           | Kết quả             |
 | :----------------------------------------------------------------------------------- | :-------------- | :------------------ |
-| Migration cho điểm 1 và 2, cập nhật `docs/ERD.md` (điểm 2, 3, 4) và README mục 6     | Dũng, Nam duyệt | PR đóng Issue #63   |
-| Job CI chạy migration và kiểm thử RLS trên PostgreSQL thật (điểm 7)                  | Dũng, Nam duyệt | PR đóng Issue #63   |
+| Migration cho điểm 1 và 2, cập nhật `docs/ERD.md` (điểm 2, 3, 4) và README mục 6     | Dũng, Nam duyệt | Nam viết thay trong PR #77 (đóng Issue #63) |
+| Job CI chạy migration và kiểm thử RLS trên PostgreSQL thật (điểm 7)                  | Dũng, Nam duyệt | Nam viết thay trong PR #77 (đóng Issue #63) |
