@@ -97,7 +97,7 @@ Bài đăng ở [Issue #23 trên repo PawPass](https://github.com/iceruychi-neti
 
 | Ảnh #1 | Ảnh #2 |
 | :---: | :---: |
-| <img width="600" alt="Ô mật khẩu PawPass chưa có nút ẩn/hiện" src="https://github.com/user-attachments/assets/d058a0fc-0e00-43b3-8c82-619a330e3eb1" /> | <img width="600" alt="Tiêu đề phụ PawPass viết thường chữ đầu" src="https://github.com/user-attachments/assets/f07d2ea7-6b71-479b-bcba-11f409633a13" /> |
+| <img width="600" alt="Ô mật khẩu PawPass chưa có nút ẩn/hiện" src="https://github.com/user-attachments/assets/d058a0fc-0e00-43b3-8c82-619a330e3eb1" /> | <img width="1411" height="466" alt="Gemini_Generated_Image_phn1elphn1elphn1" src="https://github.com/user-attachments/assets/f8cb6ee1-7355-4dc2-99a1-d20eddf0e92e" /> |
 
 **Phản hồi của nhóm PawPass** ([bình luận 28/11](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/23#issuecomment-7241338575)):
 
