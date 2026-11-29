@@ -201,8 +201,9 @@
 | 5   | Nên có chỉnh tốc độ âm thanh cho lofi                                                    | Không làm lúc này | Stream trực tiếp của YouTube không đổi tốc độ được và âm Lofi Web Audio là vòng lặp cố định; ngoài phạm vi PRD, ghi vào hướng phát triển.                     |
 | 6   | Danh sách link YouTube yêu thích/đã lưu và ảnh bìa thumbnail                             | Làm một phần      | Đã thêm ảnh bìa vào danh sách phát; riêng danh sách yêu thích đồng bộ nhiều thiết bị cần thêm bảng database và sửa PRD nên để vào hướng phát triển.           |
 
-**Từ nhóm 4 của Triết:**
+**Từ nhóm 4 của Triết (PawPass):**
 
+- **Các góp ý trùng với nhóm Đạt:** nhóm Triết cũng nêu các góp ý 1 – 6 ở bảng trên; dùng chung quyết định và PR #51.
 - **Nội dung góp ý:** Giao diện trang chủ đẹp, chuẩn cấu trúc, web mượt mà và chức năng ổn; tuy nhiên giao diện phần app (`/app`) chưa tốt ("kiểu high tech nhưng mà chưa tới"), đặc biệt phần theme chưa được đẹp.
 - **Quyết định:** Không làm lúc này, ghi nhận để cập nhật thêm bộ theme đa dạng hơn ở giai đoạn phát triển tiếp theo (coming soon).
 
